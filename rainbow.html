@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203326">
+  <meta name="description" content="Explore the changing moods of Africa with LS African Tours.">
+  <title>Rainbow | LS African Tours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="nature-pages.css">
+</head>
+<body class="nature-page rainbow-page">
+  <div class="announcement"><span>AUTHENTIC AFRICAN EXPERIENCES</span><span class="announce-dot"></span><span>MADE FOR THE JOURNEY</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="LS African Tours home"><img src="assets/logo-transparent.png" alt="LS African Tours"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html#home">Home</a><a href="index.html#experiences">Experiences</a><a href="index.html#victoria-falls">Victoria Falls</a><a href="rainfall.html">Rainfall</a><a href="rainbow.html">Rainbow</a><a href="wind.html">Wind</a>
+      <a class="nav-cta" href="index.html#contact">Plan your trip <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="nature-hero">
+      <div class="nature-backdrop"></div>
+      <div class="nature-overlay"></div>
+      <div class="weather-effects rainbow-effects" aria-hidden="true">
+        <svg class="real-rainbow" viewBox="0 0 1200 650" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="rainbowBands" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e94b43"/><stop offset=".17" stop-color="#f28b38"/>
+              <stop offset=".34" stop-color="#f5d34f"/><stop offset=".51" stop-color="#55a96c"/>
+              <stop offset=".68" stop-color="#4c8fd8"/><stop offset=".84" stop-color="#6555ad"/>
+              <stop offset="1" stop-color="#a64c91"/>
+            </linearGradient>
+            <filter id="rainbowSoft" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="5"/>
+            </filter>
+          </defs>
+          <path d="M90 650 A510 510 0 0 1 1110 650" fill="none" stroke="url(#rainbowBands)" stroke-width="42" opacity=".17" filter="url(#rainbowSoft)"/>
+          <path d="M90 650 A510 510 0 0 1 1110 650" fill="none" stroke="#d94b43" stroke-width="13" opacity=".72"/>
+          <path d="M112 650 A488 488 0 0 1 1088 650" fill="none" stroke="#ed8b3c" stroke-width="13" opacity=".72"/>
+          <path d="M134 650 A466 466 0 0 1 1066 650" fill="none" stroke="#f1d45b" stroke-width="13" opacity=".72"/>
+          <path d="M156 650 A444 444 0 0 1 1044 650" fill="none" stroke="#65ad79" stroke-width="13" opacity=".72"/>
+          <path d="M178 650 A422 422 0 0 1 1022 650" fill="none" stroke="#5b9bd0" stroke-width="13" opacity=".72"/>
+          <path d="M200 650 A400 400 0 0 1 1000 650" fill="none" stroke="#6963b2" stroke-width="13" opacity=".72"/>
+          <path d="M222 650 A378 378 0 0 1 978 650" fill="none" stroke="#a45d9c" stroke-width="13" opacity=".72"/>
+        </svg>
+        <div class="sun-glow"></div>
+      </div>
+      <div class="nature-copy">
+        <div class="eyebrow"><span></span> COLOURS AFTER THE RAIN</div>
+        <h1>Chase the light<br><em>follow the rainbow.</em></h1>
+        <p>A little rain, a little sunshine and a breathtaking African sky. Discover the magic that appears when the two meet.</p>
+        <div class="nature-actions">
+          <a class="btn btn-gold" href="index.html#contact">Plan your African journey <span aria-hidden="true">→</span></a>
+          <a class="nature-back-link" href="index.html">Return to LS African Tours</a>
+        </div>
+      </div>
+      <div class="nature-caption"><span>THE BEAUTY OF AFRICA</span><b>A MOMENT OF WONDER</b></div>
+      <div class="weather-label">LIGHT • COLOUR • MAGIC</div>
+    </section>
+    <section class="nature-story">
+      <div class="nature-story-inner">
+        <div class="eyebrow dark"><span></span> NATURE HAS ITS OWN RHYTHM</div>
+        <h2>Every season tells<br><em>a different story.</em></h2>
+        <p>From dramatic skies to quiet moments in the wild, Africa is always changing. Let LS African Tours help you discover the landscapes, wildlife and experiences that make every journey unforgettable.</p>
+        <a class="under-link" href="index.html#contact">Start planning your trip <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="nature-footer"><a href="index.html">LS AFRICAN TOURS</a><span>DISCOVER AFRICA. EXPERIENCE MORE.</span><a href="index.html#contact">GET IN TOUCH ↗</a></footer>
+  <script src="script.js"></script>
+  <script src="nature-pages.js"></script>
+</body>
+</html>

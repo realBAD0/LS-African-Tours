@@ -1,0 +1,65 @@
+
+/* Three animated nature experience pages */
+.nature-page{background:#f8f8f3}
+.nature-hero{height:min(790px,84vh);min-height:640px;position:relative;overflow:hidden;background:#1c3023;color:white;display:flex;align-items:center}
+.nature-backdrop,.nature-overlay,.weather-effects{position:absolute;inset:0}
+.nature-backdrop{background-position:center;background-size:cover;transform:scale(1.04);animation:natureZoom 22s ease-in-out infinite alternate}
+.rain-page .nature-backdrop{background-image:url("assets/victoria-falls-rainforest.jpg")}
+.rainbow-page .nature-backdrop{background-image:url("assets/victoria-falls-rainforest.jpg")}
+.wind-page .nature-backdrop{background-image:url("assets/zimbabwe-wildlife-safari.jpg")}
+.nature-overlay{background:linear-gradient(90deg,rgba(12,26,18,.82),rgba(16,31,21,.4) 57%,rgba(16,31,21,.08)),linear-gradient(0deg,rgba(10,20,13,.22),transparent 50%)}
+.nature-copy{position:relative;z-index:5;margin-left:12%;max-width:680px;padding:70px 24px 90px 0}
+.nature-copy h1{font-size:clamp(52px,7vw,90px);line-height:1.02;margin:27px 0 22px}
+.nature-copy h1 em{color:#e0bd79;font-weight:500}
+.nature-copy>p{font-size:15px;line-height:1.9;color:#e5e9e1;max-width:510px}
+.nature-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:34px}
+.nature-back-link{font-size:11px;color:#f1eee4;border-bottom:1px solid #d8b66e;padding-bottom:7px}
+.nature-caption{position:absolute;z-index:5;right:8%;bottom:55px;display:flex;flex-direction:column;gap:8px;text-align:right}
+.nature-caption span{font-size:8px;letter-spacing:2px;color:#e3c17b}
+.nature-caption b{font:500 22px "Playfair Display",serif}
+.weather-label{position:absolute;z-index:5;left:12%;bottom:36px;font-size:8px;letter-spacing:2.4px;color:#e9e9dd}
+.nature-story{padding:105px 10%;background:#f0eee6}
+.nature-story-inner{max-width:690px;margin:auto;text-align:center}
+.nature-story h2{font-size:clamp(38px,5vw,60px);line-height:1.12;margin:22px 0}
+.nature-story h2 em{color:#a37e40}
+.nature-story p{font-size:13px;line-height:2;color:#6d776d;max-width:590px;margin:0 auto}
+.nature-story .under-link{margin-top:26px}
+.nature-footer{background:#19291e;color:#d8dfd6;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:25px 10%;font-size:9px;letter-spacing:1.8px}
+.nature-footer a:first-child{font-weight:700;color:#e0bd79}
+.nature-footer span{color:#aeb9ad}
+
+/* Realistic continuous rainfall and a natural rainbow arc */
+.rain-effects{pointer-events:none;overflow:hidden}
+.live-rain-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:.9}
+.rain-haze{background:linear-gradient(180deg,rgba(190,211,218,.02) 0%,rgba(190,211,218,.12) 55%,rgba(190,211,218,.27) 100%);mix-blend-mode:screen}
+.rain-ground-mist{position:absolute;left:-10%;right:-10%;bottom:-9%;height:34%;background:radial-gradient(ellipse at 50% 100%,rgba(221,235,231,.28),transparent 68%);filter:blur(15px);animation:mistDrift 9s ease-in-out infinite alternate}
+@keyframes mistDrift{to{transform:translateX(4%) scale(1.08);opacity:.7}}
+.rainbow-page .nature-overlay{background:linear-gradient(90deg,rgba(14,27,19,.72),rgba(15,29,20,.16) 65%,rgba(15,29,20,.02))}
+.rainbow-effects{overflow:hidden;pointer-events:none}
+.real-rainbow{position:absolute;width:min(105vw,1320px);height:auto;left:50%;top:50%;transform:translate(-50%,-42%);overflow:visible;opacity:.92;filter:drop-shadow(0 2px 9px rgba(255,255,255,.17));animation:rainbowAppear 4s ease-out both,rainbowShimmer 9s ease-in-out 4s infinite alternate}
+@keyframes rainbowAppear{from{opacity:0;filter:blur(8px)}to{opacity:.92;filter:blur(0)}}
+@keyframes rainbowShimmer{from{opacity:.78}to{opacity:.98}}
+.sun-glow{position:absolute;width:300px;height:300px;border-radius:50%;right:12%;top:8%;background:radial-gradient(circle,#fffce9 0%,rgba(255,244,205,.75) 12%,rgba(255,218,143,.25) 42%,transparent 72%);animation:sunPulse 7s ease-in-out infinite alternate}
+@keyframes sunPulse{to{transform:scale(1.12);opacity:.72}}
+.wind-layer i{position:absolute;bottom:-15px;width:2px;height:150px;background:linear-gradient(transparent,#b9cfa2aa,transparent);transform-origin:bottom;animation:grassSway 3s ease-in-out infinite}
+.wind-layer i:nth-child(1){left:8%;height:170px;animation-delay:-.4s}.wind-layer i:nth-child(2){left:19%;height:110px;animation-delay:-1.3s}.wind-layer i:nth-child(3){left:33%;height:185px;animation-delay:-.8s}.wind-layer i:nth-child(4){left:46%;height:125px;animation-delay:-2s}.wind-layer i:nth-child(5){left:59%;height:160px;animation-delay:-.6s}.wind-layer i:nth-child(6){left:72%;height:120px;animation-delay:-1.8s}.wind-layer i:nth-child(7){left:83%;height:190px;animation-delay:-.9s}.wind-layer i:nth-child(8){left:93%;height:135px;animation-delay:-2.4s}.wind-layer i:nth-child(9){left:27%;height:145px;animation-delay:-1.5s}
+@keyframes grassSway{0%,100%{transform:rotate(-13deg)}50%{transform:rotate(17deg)}}
+.wind-lines{background:repeating-linear-gradient(170deg,transparent 0 85px,rgba(238,244,220,.18) 86px,transparent 88px);animation:windDrift 8s linear infinite}
+@keyframes windDrift{from{background-position:0 0}to{background-position:500px -100px}}
+.nature-links-section{background:#eeeae0}
+.nature-links-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nature-link-card{height:290px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:25px;color:white;background-size:cover;background-position:center;isolation:isolate;transition:transform .4s,box-shadow .4s}
+.nature-link-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,22,14,.86),rgba(10,22,14,.04) 80%);z-index:-1}
+.nature-link-card:after{content:"";position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;z-index:-2;transition:transform .8s}
+.nature-link-card:hover{transform:translateY(-7px);box-shadow:0 18px 35px #17271b30}
+.nature-link-card:hover:after{transform:scale(1.08)}
+.rain-link{background-image:url("assets/victoria-falls-rainforest.jpg")}
+.rainbow-link{background-image:url("assets/victoria-falls-rainforest.jpg")}
+.wind-link{background-image:url("assets/zimbabwe-wildlife-safari.jpg")}
+.nature-link-card span{font-size:8px;letter-spacing:2px;color:#e3c17b;font-weight:700}
+.nature-link-card strong{font:500 29px "Playfair Display",serif;margin:9px 0}
+.nature-link-card i{font-style:normal;font-size:10px;color:#e6e9e1}
+@keyframes natureZoom{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+@media(max-width:800px){.nature-links-grid{grid-template-columns:1fr}.nature-link-card{height:230px}.nature-copy{margin-left:7%;padding-right:7%}.nature-caption{right:7%}.weather-label{left:7%}.nature-footer{padding:24px 7%;flex-wrap:wrap}}
+@media(max-width:650px){.nature-hero{min-height:680px;height:90vh}.nature-copy h1{font-size:53px}.nature-copy>p{font-size:13px}.nature-actions{align-items:flex-start;flex-direction:column;gap:18px}.nature-caption{bottom:65px}.nature-caption b{font-size:18px}.nature-story{padding:75px 7%}.nature-footer{font-size:8px}.real-rainbow{width:145vw;top:42%;transform:translate(-50%,-35%)}}
+@media(prefers-reduced-motion:reduce){.nature-backdrop,.live-rain-canvas,.real-rainbow,.sun-glow,.wind-layer i,.wind-lines{animation:none!important}.live-rain-canvas{display:none}}
