@@ -73,19 +73,24 @@
 .nature-links-section:before{content:"";position:absolute;width:420px;height:420px;right:-280px;top:-220px;border:1px solid #b58b4838;border-radius:50%;box-shadow:0 0 0 58px #b58b4810,0 0 0 116px #b58b4808;pointer-events:none}
 .nature-links-section .section-heading{position:relative;z-index:1;margin-bottom:38px}
 .nature-links-grid{display:grid;grid-template-columns:minmax(0,1.18fr) repeat(2,minmax(0,1fr));gap:20px;position:relative;z-index:1}
-.nature-link-card{height:390px;position:relative;overflow:hidden;display:flex;flex-direction:column;color:#26352a;background:#fff;box-shadow:0 14px 34px #253a2815;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
-.nature-card-image{height:220px;position:relative;overflow:hidden;background:#d8d7ce}
-.nature-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.nature-link-card{height:430px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#fff;background-color:#263b2b;background-size:cover;background-position:center;isolation:isolate;box-shadow:0 14px 35px #263b2b16;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.nature-link-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#10201618 25%,#10201608 42%,#102016ed 100%),linear-gradient(90deg,#10201622,transparent 70%);z-index:-1;transition:background .45s}
+.nature-link-card:after{content:"";position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;z-index:-2;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .45s}
 .nature-link-card:hover{transform:translateY(-9px);box-shadow:0 24px 48px #263b2b38}
-.nature-link-card:hover .nature-card-image img{transform:scale(1.06)}
-.nature-rainbow{position:absolute;width:100%;height:100%;left:0;top:0;opacity:.92;filter:drop-shadow(0 2px 9px #fff3);animation:natureRainbow 5s ease-in-out infinite alternate}
-@keyframes natureRainbow{from{opacity:.58;transform:scale(.94)}to{opacity:.92;transform:scale(1)}}
+.nature-link-card:hover:before{background:linear-gradient(180deg,#10201612 20%,#10201608 38%,#102016f0 100%)}
+.nature-link-card:hover:after{transform:scale(1.075);filter:saturate(1.08)}
+.rain-link{background-image:url("assets/victoria-falls-aerial.jpg")}
+.rainbow-link{background-image:url("assets/zambezi-sunset-cruise.jpg");background-position:62% center}
+.wind-link{background-image:url("assets/zimbabwe-wildlife-safari.jpg")}
+.nature-rainbow{position:absolute;z-index:-1;width:88%;height:auto;left:50%;top:38%;transform:translate(-50%,-50%) scale(.94);opacity:.82;filter:drop-shadow(0 3px 8px #fff5);animation:natureRainbow 5s ease-in-out infinite alternate}
+.rainbow-link:before{background:linear-gradient(180deg,#10201612 18%,#10201608 35%,#102016ed 100%)}
+@keyframes natureRainbow{from{opacity:.58;transform:translate(-50%,-50%) scale(.94)}to{opacity:.9;transform:translate(-50%,-50%) scale(1)}}
 .nature-card-number{position:absolute;top:24px;left:24px;padding:9px 12px;border:1px solid #ffffff55;background:#17251b38;font-size:9px;line-height:1;letter-spacing:2px;color:#f1d69d;font-weight:700;backdrop-filter:blur(6px)}
-.nature-card-copy{position:relative;min-height:170px;padding:23px 21px 25px}
-.nature-card-copy strong{display:block;font:500 23px/1.2 "Playfair Display",serif;color:#2c4030;margin:0 0 10px}
-.nature-card-copy p{max-width:260px;margin:0;color:#687368;font-size:11px;line-height:1.55}
-.nature-card-action{display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding-bottom:7px;border-bottom:1px solid #b58b48;color:#805f32;font-size:9px;font-weight:700;letter-spacing:.5px;font-style:normal;transition:gap .35s,color .35s}
-.nature-card-action i{font-size:10px}
-.nature-link-card:hover .nature-card-action{gap:18px;color:#2c4030}
-@media(max-width:900px){.nature-links-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.nature-card-copy{min-height:155px}}
-@media(max-width:650px){.nature-links-section:before{display:none}.nature-links-grid{grid-template-columns:1fr}.nature-link-card{height:390px}.nature-card-image{height:220px}.nature-card-copy strong{font-size:23px}.nature-card-copy p{font-size:11px}.nature-card-number{top:20px;left:20px}}
+.nature-card-copy{padding-right:34px}
+.nature-card-copy strong{display:block;font:500 clamp(28px,3vw,38px)/1.08 "Playfair Display",serif;margin:0 0 10px;letter-spacing:-.5px}
+.nature-card-copy p{max-width:260px;margin:0;color:#dfe5dc;font-size:12px;line-height:1.65;opacity:.92}
+.nature-card-action{position:absolute;right:26px;bottom:27px;display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1px solid #d9b66e;color:#f1d69d;overflow:hidden;font-size:0;font-style:normal;transition:background .35s,color .35s,transform .35s}
+.nature-card-action i{font-size:13px}
+.nature-link-card:hover .nature-card-action{background:#c49a50;color:#1b2b20;border-color:#c49a50;transform:translateX(3px)}
+@media(max-width:900px){.nature-links-grid{gap:14px}.nature-link-card{height:390px;padding:24px}.nature-card-action{right:22px;bottom:22px}}
+@media(max-width:650px){.nature-links-section:before{display:none}.nature-links-grid{grid-template-columns:1fr}.nature-link-card{height:320px}.nature-card-copy strong{font-size:32px}.nature-card-copy p{font-size:11px}.nature-card-number{top:20px;left:20px}}
