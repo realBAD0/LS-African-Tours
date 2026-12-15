@@ -72,16 +72,19 @@
 .nature-links-section{background:#efece3;position:relative;overflow:hidden}
 .nature-links-section:before{content:"";position:absolute;width:420px;height:420px;right:-280px;top:-220px;border:1px solid #b58b4838;border-radius:50%;box-shadow:0 0 0 58px #b58b4810,0 0 0 116px #b58b4808;pointer-events:none}
 .nature-links-section .section-heading{position:relative;z-index:1;margin-bottom:38px}
-.nature-links-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative;z-index:1}
+.nature-links-grid{display:grid;grid-template-columns:minmax(0,1.18fr) repeat(2,minmax(0,1fr));gap:20px;position:relative;z-index:1}
 .nature-link-card{height:430px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#fff;background-color:#263b2b;background-size:cover;background-position:center;isolation:isolate;box-shadow:0 14px 35px #263b2b16;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
 .nature-link-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#10201618 25%,#10201608 42%,#102016ed 100%),linear-gradient(90deg,#10201622,transparent 70%);z-index:-1;transition:background .45s}
 .nature-link-card:after{content:"";position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;z-index:-2;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .45s}
 .nature-link-card:hover{transform:translateY(-9px);box-shadow:0 24px 48px #263b2b38}
 .nature-link-card:hover:before{background:linear-gradient(180deg,#10201612 20%,#10201608 38%,#102016f0 100%)}
 .nature-link-card:hover:after{transform:scale(1.075);filter:saturate(1.08)}
-.rain-link{background-image:url("assets/victoria-falls-rainforest.jpg")}
-.rainbow-link{background-image:url("assets/victoria-falls-rainforest.jpg");background-position:62% center}
+.rain-link{background-image:url("assets/victoria-falls-aerial.jpg")}
+.rainbow-link{background-image:url("assets/zambezi-sunset-cruise.jpg");background-position:62% center}
 .wind-link{background-image:url("assets/zimbabwe-wildlife-safari.jpg")}
+.nature-rainbow{position:absolute;z-index:-1;width:88%;height:auto;left:50%;top:38%;transform:translate(-50%,-50%) scale(.94);opacity:.82;filter:drop-shadow(0 3px 8px #fff5);animation:natureRainbow 5s ease-in-out infinite alternate}
+.rainbow-link:before{background:linear-gradient(180deg,#10201612 18%,#10201608 35%,#102016ed 100%)}
+@keyframes natureRainbow{from{opacity:.58;transform:translate(-50%,-50%) scale(.94)}to{opacity:.9;transform:translate(-50%,-50%) scale(1)}}
 .nature-card-number{position:absolute;top:24px;left:24px;padding:9px 12px;border:1px solid #ffffff55;background:#17251b38;font-size:9px;line-height:1;letter-spacing:2px;color:#f1d69d;font-weight:700;backdrop-filter:blur(6px)}
 .nature-card-copy{padding-right:34px}
 .nature-card-copy strong{display:block;font:500 clamp(28px,3vw,38px)/1.08 "Playfair Display",serif;margin:0 0 10px;letter-spacing:-.5px}
